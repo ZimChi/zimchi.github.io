@@ -1,26 +1,26 @@
 .about-header {
   background-color: #77777a;
   color: #111;
-  padding-top: 85px;
+  padding-top: 5.3125rem;
 }
 
 .about-header-wrapper {
-  max-width: 600px;
+  max-width: 37.5rem;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 1.25rem;
 }
 
 .about-card {
   background-color: #e4e4e5;
-  padding: 30px 20px 30px;
-  margin: 0 -2px;
+  padding: 1.875rem 1.25rem 1.875rem;
+  margin: 0 -0.125rem;
   line-height: 1.6;
 }
 
 .about {
-  max-width: 600px;
+  max-width: 37.5rem;
   margin: 0 auto;
-  padding: 3rem 20px 60px;
+  padding: 3rem 1.25rem 3.75rem;
   line-height: 1.6;
 }
 
@@ -28,7 +28,7 @@
   display: flex;
   align-items: center;
   gap: 1.25rem;
-  margin-bottom: 23px;
+  margin-bottom: 1.4375rem;
 }
 
 .about-intro p {
@@ -36,15 +36,15 @@
 }
 
 .about-photo {
-  width: 128px;
-  height: 128px;
+  width: 8rem;
+  height: 8rem;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
 }
 
 .about-links {
-  margin-top: 20px;
+  margin-top: 1.25rem;
   margin-bottom: 0;
 }
 

@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .content-wrapper {
-  max-width: 600px;
+  max-width: 37.5rem;
 }
 
 .article-preview {
@@ -20,14 +20,14 @@
 
 @media (max-width: 610px) {
   .article-preview {
-    padding: 5px;
+    padding: 0.3125rem;
 
   }
 }
 
 .article-preview h2 {
   font-size: 1.25rem;
-  max-width: 700px;
+  max-width: 43.75rem;
   margin: 0 auto;
   opacity: 0.9;
 }
@@ -35,20 +35,20 @@
 .article-preview p {
   font-size: 1.25rem;
   font-weight: 400;
-  max-width: 700px;
+  max-width: 43.75rem;
   margin: 0 auto;
   opacity: 0.9;
   color: inherit;
 }
 
 .article-link {
-  margin-top: 40px;
-  margin-bottom: 40px;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
   display: inline-block;
   font-size: 0.9rem;
   color: inherit;
   text-decoration: none;
-  padding: 12px 24px;
+  padding: 0.75rem 1.5rem;
   border: 2px solid currentColor; /* Automatically matches the text color of the parent post */
   text-transform: uppercase;
   font-weight: 700;

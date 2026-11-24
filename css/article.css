@@ -1,10 +1,10 @@
 
 .home-icon {
     position: absolute;
-    top: 20px;
-    left: 20px;
+    top: 1.25rem;
+    left: 1.25rem;
     text-decoration: none;
-    font-size: 24px;
+    font-size: 1.5rem;
     color: white; /* base color */
     mix-blend-mode: difference;
 }
@@ -12,13 +12,13 @@
 
 .article-header {
   width: 100%;
-  padding: 60px 0 0 0;
+  padding: 3.75rem 0 0 0;
   box-sizing: border-box;
 }
 
 
 .post-header-content-wrapper {
-  max-width: 720px;
+  max-width: 45rem;
   margin: 0 auto;
   box-sizing: border-box;
 }
@@ -28,7 +28,7 @@
   max-width: 100%;
   height: auto;
   display: block;
-  margin: 10px auto 0 auto;
+  margin: 0.625rem auto 0 auto;
 }
 
 
@@ -41,16 +41,16 @@
 .page {
   background-color: #2a2a2a;
   color: #f2f2f2;
-  max-width: 720px;
-  padding: 40px 48px;
-  border-radius: 0 0 10px 10px;
+  max-width: 45rem;
+  padding: 2.5rem 3rem;
+  border-radius: 0 0 0.625rem 0.625rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   margin: 0 auto;
 }
 
 section h1.post-title {
   font-size: 1.5rem;
-  margin-bottom:20px;
+  margin-bottom:1.25rem;
 }
 
 section h2 {
@@ -59,16 +59,16 @@ section h2 {
 
 section p {
   font-size: 1rem;
-  margin: 0 0 22px 0;
+  margin: 0 0 1.375rem 0;
   color: #f2f2f2;
-  line-height:26px;
+  line-height:1.625rem;
 }
 
 @media (max-width: 610px) {
   .post-header-content-wrapper,
   .page {
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
   }
 }
 
@@ -77,9 +77,9 @@ pre {
   font-size: 0.9rem;
   background-color: #111;
   color: #f2f2f2;
-  padding: 12px 16px;
-  margin: 0 0 24px 0;
-  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1.5rem 0;
+  border-radius: 0.25rem;
   border: 1px solid #444;
   overflow-x: auto;
   white-space: pre;
