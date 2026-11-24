@@ -5,6 +5,14 @@
 @import url('css/footer.css');
 
 
+html {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
 body {
   margin: 0px;
   font-family: "Fira Mono", monospace;
