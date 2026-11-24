@@ -1,0 +1,89 @@
+.about-header {
+  background-color: #77777a;
+  color: #111;
+  padding-top: 85px;
+}
+
+.about-header-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-card {
+  background-color: #e4e4e5;
+  padding: 30px 20px 30px;
+  margin: 0 -2px;
+  line-height: 1.6;
+}
+
+.about {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 3rem 20px 60px;
+  line-height: 1.6;
+}
+
+.about-intro {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 23px;
+}
+
+.about-intro p {
+  margin: 0;
+}
+
+.about-photo {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.about-links {
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+.about-links a {
+  margin-right: 1.5em;
+}
+
+.news h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0 0 2rem;
+}
+
+.news-entry {
+  margin-bottom: 2.5rem;
+}
+
+.news-entry p {
+  margin: 0 0 0.5rem;
+}
+
+.news-meta {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+
+.news-type {
+  margin-left: 1.5em;
+}
+
+/* Medium */
+@media (max-width: 1024px) {
+}
+
+/* Small */
+@media (max-width: 610px) {
+  .about-intro {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

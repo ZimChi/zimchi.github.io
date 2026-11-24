@@ -7,22 +7,15 @@ footer {
 }
 
 footer p {
-    font-family: monospace;
     margin: 0;
     letter-spacing: 0.05em;
 }
 
 footer a {
     color: inherit;
-}
-
-.footer-email {
-    font-size: 1rem;
-    text-transform: lowercase;
-    margin-bottom: 15px;
+    text-underline-offset: 0.25em;
 }
 
 .footer-copy {
-    font-size: 0.7rem;
-    text-transform: uppercase;
+    font-size: 0.85rem;
 }
