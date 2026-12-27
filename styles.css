@@ -17,8 +17,13 @@ html::-webkit-scrollbar {
 body {
   margin: 0;
   font-family: "Fira Mono", monospace;
+  font-weight: 400;
   background-color: #2a2a2a;
   color: #f2f2f2;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: inherit;
 }
 
 .responsive-img {
@@ -26,6 +31,16 @@ body {
   width: 100%;
 }
 
+@media (max-width: 610px) {
+  .responsive-img {
+    width: 86%;
+  }
+
+  .article-preview .responsive-img {
+    display: block;
+    margin: 7% auto 1.5rem;
+  }
+}
 
 a {
   color: inherit;
@@ -39,6 +54,11 @@ a {
 .post-forte {
   background-color: #2a3a4d;
   color: #d9dde3;
+}
+
+.more-from {
+  background-color: #aeb4bb;
+  color: #2a2a2a;
 }
 
 .post-proxy {

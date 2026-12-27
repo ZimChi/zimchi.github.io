@@ -1,3 +1,8 @@
+.home-icon:has(+ .about-header) {
+  color: #2a2a2a;
+  mix-blend-mode: normal;
+}
+
 .about-header {
   background-color: #77777a;
   color: #111;
@@ -52,10 +57,51 @@
   margin-right: 1.5em;
 }
 
+.about h1,
 .news h2 {
   font-size: 1rem;
-  font-weight: 400;
   margin: 0 0 2rem;
+}
+
+.project-steps {
+  margin: 0 0 3rem;
+  padding-left: 3ch;
+}
+
+.project-steps li + li {
+  margin-top: 1.5rem;
+}
+
+.about details {
+  margin-left: 3ch;
+  overflow-wrap: anywhere;
+}
+
+.about summary {
+  display: flex;
+  align-items: center;
+  gap: 1ch;
+  width: fit-content;
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+  cursor: pointer;
+}
+
+.about summary::-webkit-details-marker {
+  display: none;
+}
+
+.about summary::after {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 1px solid;
+  border-bottom: 1px solid;
+  transform: rotate(45deg);
+}
+
+.about details[open] summary::after {
+  transform: rotate(225deg);
 }
 
 .news-entry {
