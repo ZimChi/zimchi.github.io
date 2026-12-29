@@ -9,6 +9,9 @@
     mix-blend-mode: difference;
 }
 
+.home-icon[href="/about#news"] {
+    font-size: 0.875rem;
+}
 
 .article-header {
   width: 100%;
@@ -48,6 +51,10 @@
   margin: 0 auto;
 }
 
+.page a {
+  overflow-wrap: anywhere;
+}
+
 section h1.post-title {
   font-size: 1.5rem;
   margin-bottom:1.25rem;
@@ -57,11 +64,20 @@ section h2 {
   margin-top: 3rem;
 }
 
-section p {
+section p,
+.article-end {
   font-size: 1rem;
   margin: 0 0 1.375rem 0;
   color: #f2f2f2;
   line-height:1.625rem;
+}
+
+.article-end {
+  margin: 2.625rem 0 0;
+}
+
+.article-end a {
+  text-decoration: underline;
 }
 
 @media (max-width: 610px) {

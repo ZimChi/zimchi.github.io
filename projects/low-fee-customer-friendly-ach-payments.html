@@ -1,3 +1,6 @@
+---
+---
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -96,6 +99,7 @@
 
 <body>
   <a href="/" class="home-icon" aria-label="Home">&#8962;</a>
+  <script src="/js/article-return.js"></script>
   <main>
     <section class="article-header post-forte">
       <div class="post-header-content-wrapper">
@@ -156,7 +160,9 @@
       </p>
     </section>
 
+    {% include article-end.html %}
   </article>
   </main>
+  {% include footer.html %}
 </body>
 </html>

@@ -49,12 +49,26 @@
 }
 
 .about-links {
+  display: flow-root;
   margin-top: 1.25rem;
-  margin-bottom: 0;
 }
 
-.about-links a {
+.about-links > a {
+  float: left;
   margin-right: 1.5em;
+}
+
+.about-contact {
+  display: grid;
+  justify-items: start;
+  gap: 0.5625rem;
+  margin-top: 1.25rem;
+  border-top: 1px solid #b4b4b6;
+  padding-top: 1.125rem;
+}
+
+.about-contact br {
+  display: none;
 }
 
 .about h1,
@@ -72,26 +86,38 @@
   margin-top: 1.5rem;
 }
 
-.about details {
+.about .contact-details {
   margin-left: 3ch;
+}
+
+.contact-details {
+  min-width: 0;
   overflow-wrap: anywhere;
 }
 
-.about summary {
+.contact-details summary {
   display: flex;
   align-items: center;
   gap: 1ch;
   width: fit-content;
-  padding: 0.5rem 1rem;
-  border: 1px solid currentColor;
   cursor: pointer;
 }
 
-.about summary::-webkit-details-marker {
+.about-links summary {
+  gap: 0.6ch;
+  text-decoration: underline;
+}
+
+.about .contact-details summary {
+  padding: 0.5rem 1rem;
+  border: 1px solid currentColor;
+}
+
+.contact-details summary::-webkit-details-marker {
   display: none;
 }
 
-.about summary::after {
+.contact-details summary::after {
   content: "";
   width: 0.45rem;
   height: 0.45rem;
@@ -100,7 +126,7 @@
   transform: rotate(45deg);
 }
 
-.about details[open] summary::after {
+.contact-details[open] summary::after {
   transform: rotate(225deg);
 }
 

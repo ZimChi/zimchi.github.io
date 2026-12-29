@@ -7,11 +7,15 @@
         </div>
         <p>Available for client projects · <a href="/how-it-works">How it works →</a></p>
 
-        <p class="about-links">
-          <a href="#">GitHub</a>
+        <div class="about-links">
           <a href="#">LinkedIn</a>
-          <a href="mailto:chielo.zimmerman@gmail.com">Contact</a>
-        </p>
+          <details class="contact-details">
+            <summary>Contact</summary>
+            <div class="about-contact">
+              {% include contact-links.html %}
+            </div>
+          </details>
+        </div>
       </div>
     </div>
   </header>

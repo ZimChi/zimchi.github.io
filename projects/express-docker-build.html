@@ -1,3 +1,6 @@
+---
+---
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,6 +96,7 @@
 
 <body>
   <a href="/" class="home-icon" aria-label="Home">&#8962;</a>
+  <script src="/js/article-return.js"></script>
   <main>
     <section class="article-header post-dockerized-node">
       <div class="post-header-content-wrapper">
@@ -146,7 +150,9 @@ npm start</code></pre>
         <pre><code>http://localhost:3000</code></pre>
       </section>
 
+      {% include article-end.html %}
     </article>
   </main>
+  {% include footer.html %}
 </body>
 </html>
