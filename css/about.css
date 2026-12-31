@@ -4,28 +4,25 @@
 }
 
 .about-header {
-  background-color: #77777a;
-  color: #111;
+  background-color: #faf6f0;
+  color: #2a2a2a;
   padding-top: 5.3125rem;
 }
 
-.about-header-wrapper {
-  max-width: 37.5rem;
-  margin: 0 auto;
-  padding: 0 1.25rem;
-}
-
 .about-card {
-  background-color: #e4e4e5;
+  background-color: #f2eee5;
   padding: 1.875rem 1.25rem 1.875rem;
-  margin: 0 -0.125rem;
   line-height: 1.6;
 }
 
+.about-header-wrapper,
 .about {
-  max-width: 37.5rem;
+  max-width: 45rem;
   margin: 0 auto;
-  padding: 3rem 1.25rem 3.75rem;
+}
+
+.about {
+  padding-block: 3rem 0.75rem;
   line-height: 1.6;
 }
 
@@ -48,54 +45,50 @@
   flex-shrink: 0;
 }
 
-.about-links {
-  display: flow-root;
-  margin-top: 1.25rem;
+.process-summary {
+  margin-top: 1rem;
+  padding-left: calc(1rem + 1px);
 }
 
-.about-links > a {
-  float: left;
-  margin-right: 1.5em;
+.process-summary p {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.process-summary a {
+  text-decoration: underline;
 }
 
 .about-contact {
   display: grid;
   justify-items: start;
   gap: 0.5625rem;
-  margin-top: 1.25rem;
-  border-top: 1px solid #b4b4b6;
+  margin-top: 2.25rem;
+  /* border-top: 1px solid #b4b4b6; */
   padding-top: 1.125rem;
+  overflow-wrap: anywhere;
+}
+
+.work-with-me {
+  margin-top: 1.25rem;
 }
 
 .about-contact br {
   display: none;
 }
 
-.about h1,
+.news {
+  margin-bottom: 27.5vh;
+  padding-inline: 1.25rem;
+}
+
 .news h2 {
   font-size: 1rem;
   margin: 0 0 2rem;
 }
 
-.project-steps {
-  margin: 0 0 3rem;
-  padding-left: 3ch;
-}
-
-.project-steps li + li {
-  margin-top: 1.5rem;
-}
-
-.about .contact-details {
-  margin-left: 3ch;
-}
-
-.contact-details {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.contact-details summary {
+.about-card summary {
   display: flex;
   align-items: center;
   gap: 1ch;
@@ -103,22 +96,17 @@
   cursor: pointer;
 }
 
-.about-links summary {
-  gap: 0.6ch;
+.steps-label {
   text-decoration: underline;
 }
 
-.about .contact-details summary {
-  padding: 0.5rem 1rem;
-  border: 1px solid currentColor;
-}
-
-.contact-details summary::-webkit-details-marker {
+.about-card summary::-webkit-details-marker {
   display: none;
 }
 
-.contact-details summary::after {
+.about-card summary::after {
   content: "";
+  flex-shrink: 0;
   width: 0.45rem;
   height: 0.45rem;
   border-right: 1px solid;
@@ -126,7 +114,7 @@
   transform: rotate(45deg);
 }
 
-.contact-details[open] summary::after {
+.about-card details[open] > summary::after {
   transform: rotate(225deg);
 }
 
@@ -154,6 +142,11 @@
 
 /* Small */
 @media (max-width: 610px) {
+  .about-header-wrapper,
+  .about {
+    padding-inline: 1.25rem;
+  }
+
   .about-intro {
     display: grid;
     grid-template-columns: auto 1fr;

@@ -20,7 +20,7 @@
 
 @media (width > 610px) {
   .article-preview .content-wrapper {
-    width: 480px;
+    width: 30rem;
   }
 }
 
