@@ -1,12 +1,17 @@
 .home-icon:has(+ .about-header) {
+  font-size: 0.875rem;
   color: #2a2a2a;
   mix-blend-mode: normal;
+}
+
+.home-glyph {
+  display: none;
 }
 
 .about-header {
   background-color: #faf6f0;
   color: #2a2a2a;
-  padding-top: 5.3125rem;
+  padding-top: 3.5rem;
 }
 
 .about-card {
@@ -29,7 +34,7 @@
 
 .about-intro {
   display: grid;
-  grid-template-columns: calc(100% / 3) 1fr;
+  grid-template-columns: auto 1fr;
   align-items: center;
   column-gap: 1.25rem;
   row-gap: 1rem;
@@ -46,9 +51,8 @@
 }
 
 .about-photo {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
+  width: 7rem;
+  height: 7rem;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -109,11 +113,6 @@
 
 /* Large */
 @media (width > 525px) {
-  .about-header-wrapper,
-  .about {
-    padding-inline: 0;
-  }
-
   .about-card {
     padding-bottom: 3rem;
   }
@@ -126,9 +125,29 @@
   .about-intro p {
     display: block;
   }
+}
 
-  .about-photo {
-    width: 8rem;
-    height: 8rem;
+@media (width > 760px) {
+  .about-header {
+    padding-top: 5.3125rem;
+  }
+
+  .about-header-wrapper,
+  .about {
+    padding-inline: 0;
+  }
+}
+
+@media (width >= 1000px) {
+  .home-icon:has(+ .about-header) {
+    font-size: 1.5rem;
+  }
+
+  .home-text {
+    display: none;
+  }
+
+  .home-glyph {
+    display: inline;
   }
 }
