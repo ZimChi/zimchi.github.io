@@ -102,12 +102,21 @@
   transition: color 0.2s ease;
 }
 
+.news-entry p:not(.news-meta),
+.news-entry > a {
+  opacity: 0.9;
+}
+
+.news-title {
+  text-decoration: none;
+}
+
 .news-entry a:active {
   color: #bfbfbf;
 }
 
 .news-meta {
-  font-size: 0.8rem;
+  font-size: 1rem;
   letter-spacing: 0.05em;
   opacity: 0.7;
 }
@@ -129,6 +138,10 @@
 
   .about-intro p {
     display: block;
+  }
+
+  .about-greeting {
+    font-size: 1.125rem;
   }
 }
 
