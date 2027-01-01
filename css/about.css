@@ -19,6 +19,7 @@
 .about {
   max-width: 45rem;
   margin: 0 auto;
+  padding-inline: 1.25rem;
 }
 
 .about {
@@ -27,14 +28,21 @@
 }
 
 .about-intro {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr;
   align-items: center;
-  gap: 1.25rem;
+  column-gap: 1.25rem;
+  row-gap: 1rem;
   margin-bottom: 1.4375rem;
 }
 
 .about-intro p {
+  display: contents;
   margin: 0;
+}
+
+.about-intro-rest {
+  grid-column: 1 / -1;
 }
 
 .about-photo {
@@ -56,6 +64,7 @@
 
 .work-with-me {
   margin-top: 1.25rem;
+  font-size: 0.875rem;
 }
 
 .about-contact br {
@@ -90,26 +99,23 @@
   margin-left: 1.5em;
 }
 
-/* Small */
-@media (max-width: 610px) {
+/* Large */
+@media (width > 610px) {
   .about-header-wrapper,
   .about {
-    padding-inline: 1.25rem;
+    padding-inline: 0;
   }
 
   .about-intro {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: center;
-    column-gap: 1.25rem;
-    row-gap: 1rem;
+    display: flex;
+    gap: 1.25rem;
   }
 
   .about-intro p {
-    display: contents;
+    display: block;
   }
 
-  .about-intro-rest {
-    grid-column: 1 / -1;
+  .work-with-me {
+    font-size: 1rem;
   }
 }

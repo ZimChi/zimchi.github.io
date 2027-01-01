@@ -27,17 +27,30 @@ h1, h2, h3, h4, h5, h6 {
 
 .responsive-img {
   margin-bottom: 1.5rem;
-  width: 100%;
+  width: 86%;
 }
 
-@media (max-width: 610px) {
+.article-preview .responsive-img {
+  display: block;
+  margin: 7% auto 1.5rem;
+}
+
+.contact-item {
+  font-size: 0.875rem;
+}
+
+@media (width > 610px) {
   .responsive-img {
-    width: 86%;
+    width: 100%;
   }
 
   .article-preview .responsive-img {
-    display: block;
-    margin: 7% auto 1.5rem;
+    display: inline;
+    margin: 0 0 1.5rem;
+  }
+
+  .contact-item {
+    font-size: 1rem;
   }
 }
 

@@ -24,6 +24,7 @@
   max-width: 45rem;
   margin: 0 auto;
   box-sizing: border-box;
+  padding-inline: 1.25rem;
 }
 
 
@@ -45,7 +46,7 @@
   background-color: #2a2a2a;
   color: #faf6f0;
   max-width: 45rem;
-  padding: 2.5rem 3rem;
+  padding: 2.5rem 1.25rem;
   border-radius: 0 0 0.625rem 0.625rem;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
   margin: 0 auto;
@@ -90,11 +91,13 @@ section p,
   text-decoration: underline;
 }
 
-@media (max-width: 610px) {
-  .post-header-content-wrapper,
+@media (width > 610px) {
+  .post-header-content-wrapper {
+    padding-inline: 0;
+  }
+
   .page {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-inline: 3rem;
   }
 }
 

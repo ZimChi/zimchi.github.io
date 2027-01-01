@@ -1,6 +1,6 @@
 footer {
     width: 100%;
-    padding: 7rem 1.25rem;
+    padding: 7rem 0.3125rem;
     text-align: center;
     box-sizing: border-box;
     border-top: 1px solid #eee;
@@ -10,9 +10,9 @@ footer .content-wrapper {
     margin: 0 auto;
 }
 
-@media (max-width: 610px) {
+@media (width > 610px) {
     footer {
-        padding-inline: 0.3125rem;
+        padding-inline: 1.25rem;
     }
 }
 

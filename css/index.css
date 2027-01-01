@@ -7,8 +7,7 @@
 }
 
 .article-preview {
-  padding-top: 10vh;
-  padding-bottom: 5vh;
+  padding: 0.3125rem;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -16,22 +15,6 @@
   align-items: center;
   text-align: center;
   box-sizing: border-box;
-}
-
-@media (width > 610px) {
-  .article-preview .content-wrapper {
-    width: 30rem;
-  }
-}
-
-@media (max-width: 610px) {
-  .article-preview {
-    padding: 0.3125rem;
-  }
-
-  .article-preview h2 {
-    width: 86%;
-  }
 }
 
 .article-preview h2,
@@ -43,6 +26,21 @@
 
 .article-preview h2 {
   opacity: 0.9;
+  width: 86%;
+}
+
+@media (width > 610px) {
+  .article-preview {
+    padding: 10vh 0 5vh;
+  }
+
+  .article-preview .content-wrapper {
+    width: 30rem;
+  }
+
+  .article-preview h2 {
+    width: auto;
+  }
 }
 
 .article-link {
