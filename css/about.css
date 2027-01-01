@@ -89,6 +89,14 @@
   margin: 0 0 0.5rem;
 }
 
+.news-entry a {
+  transition: color 0.2s ease;
+}
+
+.news-entry a:active {
+  color: #bfbfbf;
+}
+
 .news-meta {
   font-size: 0.8rem;
   letter-spacing: 0.05em;
