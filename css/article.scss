@@ -84,6 +84,19 @@ section p,
   margin: 2.625rem 0 0;
 }
 
+.article-intro {
+  margin: 3.125rem 0;
+}
+
+.article-contact {
+  margin-top: 3.125rem;
+}
+
+.back-arrow {
+  display: inline-block;
+  margin-right: 1ch;
+}
+
 @media #{$medium} {
   section h1.post-title {
     font-size: 1.5rem;
