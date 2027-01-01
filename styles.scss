@@ -29,30 +29,39 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: inherit;
 }
 
-.responsive-img {
-  margin-bottom: 1.5rem;
-  width: 86%;
+h2 {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
 }
 
-.article-preview .responsive-img {
+h3 {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media #{$medium} {
+  h2 {
+    font-size: 1.5rem;
+    line-height: normal;
+  }
+
+  h3 {
+    font-size: 1.17em;
+    line-height: normal;
+  }
+}
+
+.responsive-img {
   display: block;
-  margin: 7% auto 1.5rem;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
 }
 
 .contact-item {
   font-size: 1rem;
 }
 
-@media #{$medium} {
-  .responsive-img {
-    width: 100%;
-  }
-
-  .article-preview .responsive-img {
-    display: inline;
-    margin: 0 0 1.5rem;
-  }
-}
 
 a {
   color: inherit;

@@ -33,6 +33,11 @@
   width: 86%;
 }
 
+.article-preview .responsive-img {
+  width: 86%;
+  margin: 7% auto 1.5rem;
+}
+
 @media #{$medium} {
   .article-preview {
     padding: 10vh 0 5vh;
@@ -44,6 +49,12 @@
 
   .article-preview h2 {
     width: auto;
+  }
+
+  .article-preview .responsive-img {
+    display: inline;
+    width: 100%;
+    margin: 0 0 1.5rem;
   }
 }
 
