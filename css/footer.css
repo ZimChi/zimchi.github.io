@@ -1,5 +1,4 @@
 footer {
-    width: 100%;
     padding: 7rem 0.3125rem;
     text-align: center;
     box-sizing: border-box;
@@ -22,15 +21,6 @@ footer p {
     letter-spacing: 0.05em;
 }
 
-footer a {
-    color: inherit;
-    text-underline-offset: 0.25em;
-}
-
 .footer-site {
     margin-top: 0.75rem;
-}
-
-.footer-site a {
-    text-underline-offset: auto;
 }

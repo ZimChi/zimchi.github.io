@@ -16,7 +16,6 @@ html::-webkit-scrollbar {
 body {
   margin: 0;
   font-family: "Fira Mono", monospace;
-  font-weight: 400;
   background-color: #2a2a2a;
   color: #faf6f0;
 }
@@ -36,7 +35,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .contact-item {
-  font-size: 0.875rem;
+  font-size: 1rem;
 }
 
 @media (width > 610px) {
@@ -47,10 +46,6 @@ h1, h2, h3, h4, h5, h6 {
   .article-preview .responsive-img {
     display: inline;
     margin: 0 0 1.5rem;
-  }
-
-  .contact-item {
-    font-size: 1rem;
   }
 }
 
@@ -70,7 +65,6 @@ a {
 
 .more-from {
   background-color: #2a2a2a;
-  color: #faf6f0;
 }
 
 .post-proxy {

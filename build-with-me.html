@@ -90,15 +90,16 @@
 </head>
 
 <body>
-  <a href="/about#news" class="home-icon">← News</a>
+  <a href="/" class="home-icon" aria-label="Home">&#8962;</a>
+  <script src="/js/article-return.js"></script>
   <main>
     <section class="article-header post-dockerized-node">
       <div class="post-header-content-wrapper">
         <h1 class="post-title">Building with me</h1>
-        <div class="post-meta">
-          <a href="/about" class="post-author">Chielo Zimmerman</a>
-          <span class="post-divider">•</span>
-          <time datetime="2026-12-29" class="post-date">December 29, 2026</time>
+        <div>
+          <a href="/about">Chielo Zimmerman</a>
+          <span>•</span>
+          <time datetime="2026-12-29">December 29, 2026</time>
         </div>
         <img src="/projects/images/metro-vault-graphite-and-blue.jpg" alt="A coffered Metro vault shaded in graphite on the left and sketched in blue on the right" class="responsive-img">
       </div>
@@ -117,6 +118,8 @@
           {% include contact-links.html %}
         </p>
       </section>
+
+      {% include article-end.html %}
     </article>
   </main>
   {% include footer.html %}

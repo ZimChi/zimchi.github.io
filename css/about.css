@@ -29,7 +29,7 @@
 
 .about-intro {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: calc(100% / 3) 1fr;
   align-items: center;
   column-gap: 1.25rem;
   row-gap: 1rem;
@@ -46,8 +46,9 @@
 }
 
 .about-photo {
-  width: 8rem;
-  height: 8rem;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
@@ -57,18 +58,17 @@
   display: grid;
   justify-items: start;
   gap: 0.5625rem;
-  margin-top: 2.25rem;
   padding-top: 1.125rem;
-  overflow-wrap: anywhere;
 }
 
 .work-with-me {
-  margin-top: 1.25rem;
-  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  font-size: 1rem;
 }
 
-.about-contact br {
-  display: none;
+.link-arrow {
+  display: inline-block;
+  margin-left: 1ch;
 }
 
 .news {
@@ -108,10 +108,14 @@
 }
 
 /* Large */
-@media (width > 610px) {
+@media (width > 525px) {
   .about-header-wrapper,
   .about {
     padding-inline: 0;
+  }
+
+  .about-card {
+    padding-bottom: 3rem;
   }
 
   .about-intro {
@@ -123,7 +127,8 @@
     display: block;
   }
 
-  .work-with-me {
-    font-size: 1rem;
+  .about-photo {
+    width: 8rem;
+    height: 8rem;
   }
 }
