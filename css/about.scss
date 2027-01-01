@@ -1,3 +1,8 @@
+---
+---
+
+@import "breakpoints";
+
 .home-icon:has(+ .about-header) {
   font-size: 0.875rem;
   color: #2a2a2a;
@@ -112,7 +117,7 @@
 }
 
 /* Large */
-@media (width > 525px) {
+@media #{$small} {
   .about-card {
     padding-bottom: 3rem;
   }
@@ -127,7 +132,7 @@
   }
 }
 
-@media (width > 760px) {
+@media #{$large} {
   .about-header {
     padding-top: 5.3125rem;
   }
@@ -138,7 +143,7 @@
   }
 }
 
-@media (width >= 1000px) {
+@media #{$xlarge} {
   .home-icon:has(+ .about-header) {
     font-size: 1.5rem;
   }

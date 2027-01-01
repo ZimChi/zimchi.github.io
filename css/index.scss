@@ -1,3 +1,8 @@
+---
+---
+
+@import "breakpoints";
+
 /* ==========================================================================
    HOMEPAGE FEEDS & PREVIEWS
    ========================================================================== */
@@ -28,7 +33,7 @@
   width: 86%;
 }
 
-@media (width > 610px) {
+@media #{$medium} {
   .article-preview {
     padding: 10vh 0 5vh;
   }
@@ -70,6 +75,7 @@
 
 .more-from a {
   text-decoration: none;
+  font-size: 1rem;
 }
 
 .more-from a > span {
@@ -78,4 +84,10 @@
 
 .more-from .author-name {
   text-decoration: underline;
+}
+
+@media #{$medium} {
+  .more-from a {
+    font-size: 1.25rem;
+  }
 }

@@ -1,3 +1,8 @@
+---
+---
+
+@import "breakpoints";
+
 /* ==========================================================================
    HERO COMPONENT
    ========================================================================== */
@@ -16,7 +21,15 @@
 }
 
 .hero h1 {
-  font-size: 1.625rem;
+  font-size: 1.25rem;
+  line-height: 1.625rem;
   letter-spacing: -0.02em;
   margin: 0 0 0.625rem 0;
+}
+
+@media #{$medium} {
+  .hero h1 {
+    font-size: 1.625rem;
+    line-height: normal;
+  }
 }

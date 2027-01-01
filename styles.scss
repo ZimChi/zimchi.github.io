@@ -1,3 +1,8 @@
+---
+---
+
+@import "breakpoints";
+
 @import url('css/index.css');
 @import url('css/hero.css');
 @import url('css/article.css');
@@ -38,7 +43,7 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 1rem;
 }
 
-@media (width > 610px) {
+@media #{$medium} {
   .responsive-img {
     width: 100%;
   }

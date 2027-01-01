@@ -1,3 +1,8 @@
+---
+---
+
+@import "breakpoints";
+
 
 .home-icon {
     position: absolute;
@@ -81,7 +86,7 @@ section p,
   margin: 2.625rem 0 0;
 }
 
-@media (width > 610px) {
+@media #{$medium} {
   .post-header-content-wrapper {
     padding-inline: 0;
   }
